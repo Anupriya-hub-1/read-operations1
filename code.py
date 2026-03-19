@@ -1,0 +1,20 @@
+file=open("Cat.txt","w")
+file.write("A cat is both a domestic animal and a wild animal.\nWe can see various colours of cats across the world.\nThe eyes of the cat shines at night.\nThe Claws of a cat are very sharp.\nThe cat is fond of milk.")
+file.close()
+file=open("Cat.txt","r")
+print(file.read())
+file.close()
+
+file1=open("Cat.txt","r")
+print(file1.read(15))
+file1.close()
+
+file2=open("Cat.txt","r")
+print(file2.readline())
+print(file2.readline())
+print(file2.readline())
+file2.close()
+
+file3=open("Cat.txt","r")
+print(file3.readlines())
+file3.close()
